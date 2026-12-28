@@ -2,7 +2,7 @@
 
 [Playtest page](https://northsouthlabs.co/timber-to-towers) · [Mac downloads](https://github.com/allen-nslabs/timber-to-towers-releases/releases)
 
-The free Mac preview runs on Apple silicon with macOS 14 or later. It includes the Unreal runtime. Download the ZIP and SHA256SUMS.txt from the same release, check the hash, then extract the ZIP and open **Timber to Towers.app**. The build is ad hoc signed and has no Apple notarization.
+The free Mac preview runs on Apple silicon with macOS 14 or later. It includes the Unreal runtime. Download the ZIP and SHA256SUMS.txt from the same release, check the hash, then extract the ZIP and open **Timber to Towers.app**. The build is ad hoc signed and has no Apple notarization. The name is a working title.
 
 Lay streets, zone the lots along them and press Play. From 1835, open **Railway** and choose where the line comes in.
 
